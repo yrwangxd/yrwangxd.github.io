@@ -105,19 +105,19 @@ CN115130502B，申请日期：2022.06.16，授权日期：2025.09.01.
 
 [17]. **王艺然**, 李文博, 姚潭等人. 融合知识图谱与多视图证据的免训练植物病害检索歧义消解框架[J]. 农业机械学报, 2026.（Accepted，国家一级学报，农业工程领域国内外权威期刊）
 
-[18]. Li J, Yuan A, **Wang Y\***, et al. SAGE-Road: Topology-Aware Road Extraction via Structure-Aware Gated Networks and Edge-Assisted Decoding[J]. ***IEEE Transactions on Geoscience and Remote Sensing***.（Accepted，中科院一区Top）
+[18]. Li J, Yuan A, **Wang Y\***, et al. SAGE-Road: Topology-Aware Road Extraction via Structure-Aware Gated Networks and Edge-Assisted Decoding[J]. ***IEEE Transactions on Geoscience and Remote Sensing***, 2027.（Accepted，中科院一区Top）
 
-[18]. Gu M, **Wang Y**, Bai J, et al. [CampusFall: A Multi-Perspective Indoor and Outdoor Fall Detection Dataset Based on Campus Surveillance](https://ieeexplore.ieee.org/abstract/document/10650614)[C]//2024 International Joint Conference on Neural Networks (**IJCNN 2024**). IEEE, 2024: 1-8.（国际神经网络联合大会，CCF C类）
+[19]. Gu M, **Wang Y**, Bai J, et al. [CampusFall: A Multi-Perspective Indoor and Outdoor Fall Detection Dataset Based on Campus Surveillance](https://ieeexplore.ieee.org/abstract/document/10650614)[C]//2024 International Joint Conference on Neural Networks (**IJCNN 2024**). IEEE, 2024: 1-8.（国际神经网络联合大会，CCF C类）
 
-[19]. Li H, Niu Y, Lin J, H Yu, W Jiang, **Y Wang\***. [Task Adaptive and Negative Prototype Generators Based Network For Few-shot Open-set Recognition](https://ieeexplore.ieee.org/abstract/document/11345842)[C]//2025 11th International Conference on Systems and Informatics (ICSAI). IEEE, 2025: 1-7.
+[20]. Li H, Niu Y, Lin J, H Yu, W Jiang, **Y Wang\***. [Task Adaptive and Negative Prototype Generators Based Network For Few-shot Open-set Recognition](https://ieeexplore.ieee.org/abstract/document/11345842)[C]//2025 11th International Conference on Systems and Informatics (ICSAI). IEEE, 2025: 1-7.
 
-[20]. 王 琨, 赵丹丹, 孙凯将, **王艺然**, 郝文璐. [抗图像大旋转和大尺度差异的视觉导航定位方法](http://www.zggxjsxb.com/CN/abstract/abstract215.shtml)[J]. 中国惯性技术学报, 2026, 34(7): 695-701.
+[21]. 王 琨, 赵丹丹, 孙凯将, **王艺然**, 郝文璐. [抗图像大旋转和大尺度差异的视觉导航定位方法](http://www.zggxjsxb.com/CN/abstract/abstract215.shtml)[J]. 中国惯性技术学报, 2026, 34(7): 695-701.
 
-[21]. 已授权国家发明专利：白静，**王艺然**，李超贤等人，[基于无监督视频表示学习的视频行为识别方法](http://epub.cnipa.gov.cn/patent/CN111832516A)，申请号：202010708067.6，专利号：CN111832516B，申请日期：2020.07.22，授权日期：2023.07.20.
+[22]. 已授权国家发明专利：白静，**王艺然**，李超贤等人，[基于无监督视频表示学习的视频行为识别方法](http://epub.cnipa.gov.cn/patent/CN111832516A)，申请号：202010708067.6，专利号：CN111832516B，申请日期：2020.07.22，授权日期：2023.07.20.
 
-[22]. 国家发明专利：白静，**王艺然**，任俊杰等人，[基于轻量化卷积网络的淡水鱼图像实时识别方法](https://xueshu.baidu.com/usercenter/paper/show?paperid=1r7n0pr0a25x08m071780v50v4190831&site=xueshu_se)，申请号：2021103089055，申请日期：2021.03.23.
+[23]. 国家发明专利：白静，**王艺然**，任俊杰等人，[基于轻量化卷积网络的淡水鱼图像实时识别方法](https://xueshu.baidu.com/usercenter/paper/show?paperid=1r7n0pr0a25x08m071780v50v4190831&site=xueshu_se)，申请号：2021103089055，申请日期：2021.03.23.
 
-[23]. 国家发明专利：张玉想，陈铮，白静，**王艺然**，刘学波，焦李成，[基于有效运动先验的视频行为关键帧采样方法](https://d.wanfangdata.com.cn/patent/ChhQYXRlbnROZXdTMjAyNDExMjIxNjU4MjISEENOMjAyNDEwNDQxNzQ2LlgaCHUzMnF0bWE2)，申请号：CN202410441746.X，申请日期：2024.04.12.
+[24]. 国家发明专利：张玉想，陈铮，白静，**王艺然**，刘学波，焦李成，[基于有效运动先验的视频行为关键帧采样方法](https://d.wanfangdata.com.cn/patent/ChhQYXRlbnROZXdTMjAyNDExMjIxNjU4MjISEENOMjAyNDEwNDQxNzQ2LlgaCHUzMnF0bWE2)，申请号：CN202410441746.X，申请日期：2024.04.12.
 
 # 💻 科研项目
 
